@@ -57,7 +57,7 @@ Source code: `src/traffic_light.ino`
 
 Add your Wokwi simulation screenshot below:
 
-**Screenshot:&#x20;**`traffic-light-simulation.png`
+![ESP32 Traffic Light Controller Simulation](traffic-light-simulation.png.png)
 
 ## 📚 Concepts Learned
 
