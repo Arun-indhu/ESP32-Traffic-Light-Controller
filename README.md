@@ -18,21 +18,21 @@ This project demonstrates a basic traffic light sequence using three LEDs: Red, 
 
 ## 🛠️ Technologies Used
 
-| Technology | Purpose |
-|---|---|
-| ESP32 | Microcontroller |
-| Embedded C / Arduino C++ | Programming |
-| Wokwi | Circuit simulation |
-| GitHub | Project documentation and code hosting |
+| Technology               | Purpose                                |
+| ------------------------ | -------------------------------------- |
+| ESP32                    | Microcontroller                        |
+| Embedded C / Arduino C++ | Programming                            |
+| Wokwi                    | Circuit simulation                     |
+| GitHub                   | Project documentation and code hosting |
 
 ## 🔌 Circuit Connections
 
-| LED | ESP32 GPIO |
-|---|---|
-| Red LED | GPIO 25 |
-| Yellow LED | GPIO 26 |
-| Green LED | GPIO 27 |
-| LED cathodes | GND |
+| LED          | ESP32 GPIO |
+| ------------ | ---------- |
+| Red LED      | GPIO 25    |
+| Yellow LED   | GPIO 26    |
+| Green LED    | GPIO 27    |
+| LED cathodes | GND        |
 
 Use a suitable current-limiting resistor for each LED.
 
@@ -47,20 +47,26 @@ Use a suitable current-limiting resistor for each LED.
 
 Source code: `src/traffic_light.ino`
 
-## 🧪 Simulation
+## 🧪 Live Simulation
 
-Platform: Wokwi ESP32 Simulator
+**Platform:** Wokwi ESP32 Simulator
 
-Simulation link: Coming soon.
+[▶ Click here to run the ESP32 Traffic Light Simulation](https://wokwi.com/projects/482089336544409601)
+
+## 📸 Project Output
+
+Add your Wokwi simulation screenshot below:
+
+**Screenshot:&#x20;**`traffic-light-simulation.png`
 
 ## 📚 Concepts Learned
 
 - GPIO configuration
 - Digital output control
-- pinMode()
-- digitalWrite()
-- delay()
-- Continuous execution using loop()
+- `pinMode()`
+- `digitalWrite()`
+- `delay()`
+- Continuous execution using `loop()`
 
 ## 🚀 Future Improvements
 
